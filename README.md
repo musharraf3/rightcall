@@ -60,8 +60,9 @@ python -m rightcall review --request examples/requests/req_02.json --offline
 python -m rightcall report --request examples/requests/req_02.json --offline
 
 # Live mode + full evals (urllib only — still zero dependencies):
+# Explicit --live sends input data to Anthropic. Use synthetic data only.
 export ANTHROPIC_API_KEY=sk-ant-...
-python -m rightcall review --request examples/requests/req_09.json --arm worker+skill
+python -m rightcall review --request examples/requests/req_09.json --arm worker+skill --live
 python evals/run_evals.py
 ```
 
